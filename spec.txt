@@ -1,0 +1,28 @@
+Lobjectfe est de cree une aplication avec react native pour andorid 
+Le but de cette improivsation est de cree une app pour un arbtire de theatre impro . Ce derne dois peemtre de cree des match . 
+Un match sera compose d'un temps golballe avec un timer qui peut etre lancer et define a alvence , puis de categorie qui pouron facillment etre reorodne 
+Le but et de repondre le oacment fait sur un carton d'arbitre avec de thetre impro . je revien par la suite sur le bo
+Laplication devrais aussi avoir un espece pour sauvegarde les theme et les idee , le princie est de pouvoir facillment rajoute des theme que on a . 
+Il devais aussi y avoir une section pour rapelle les regle impor et les diffrent geste en cas de faute 
+il devrais y avoir une peteit section icone ou on peux remplire le nom et numeruaéx des joeur par equipe avec le nom de equipe anis que els faute mise a chauqe equipe 
+on poura aussi avoir un rajotu de point optionlle 
+
+Concerant le carton de theme il devais etre facillment lisible et categorisable on dois avoir : dans lore en haut : la nautre : mixe ou compare , la ategorie : libre , western , ect , au centre en gros et visible le theme , puis en dssous le nombre  de joeur et le temps . 
+
+Lorsque un theme est place dans le pacing (nom done au liste de theme dans lordre ) , on poura apyer sur un bouton concuse qui lancera les 20s de cocuse , puis a la fin du temps un bouton lay qui lane le crono pour la dure pre determine . 
+On vera ensuite le cron en ros pour facillment voir combien de temps il reste . On aura aussi des vibraion a 2 min , 1 min , 30s , 10 s , puis une vibration sptaille quand le temp est ecoule (ne pas metre de son ) 
+
+Tout ses edtable doive povur etre confirable facillment . 
+
+Concernat le desinge je veux une applcation moderne et intuive avec des couleur les gen doive pouvoir faivllment la prendre en main . 
+il dois y avoir des icon , et pouvoir facillemnt rajout ses icon au theme .
+
+Une etape imporant sera mise sur l'achitrue de app afin quele sois facille a comprondre
+
+Pur les categorie je pourais avoir une lsite de categorie deja remplis lus un champ libre , par daut la categoi sea libre , nombre de joeur illuimte . dans els otpion je devrais pouvoir rajoute des categorie comme je veux . 
+
+opur les theme je devais avoir une ite mais aussi pouvr les classe par sous categorie .
+je devrais avoir un des otpion pour perosnalise , les vibatin le theme , ect 
+
+pour le theme je peux les cree a la vole ou les selction dans ma banque e theme déjà fait 
+pur les rgle ej voudrias avoir des image trouve sur unitnet avec notmaent les gest a fair des abitre 

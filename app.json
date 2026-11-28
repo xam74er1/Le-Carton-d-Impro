@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "Le Carton d'Impro",
+    "slug": "carton-impro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "cartonimpro",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "icon": "./assets/expo.icon",
+      "bundleIdentifier": "fr.cartonimpro.app"
+    },
+    "android": {
+      "package": "fr.cartonimpro.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#F1ECFF",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "android.permission.VIBRATE"
+      ],
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "single",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#F1ECFF",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 120
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Le Carton d'Impro utilise vos photos pour illustrer les gestes d'arbitre et les thèmes.",
+          "cameraPermission": "Le Carton d'Impro utilise l'appareil photo pour photographier les gestes d'arbitre."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#5B3DF5"
+        }
+      ],
+      "expo-sharing",
+      "expo-font",
+      "./plugins/withShortCxxPath"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}

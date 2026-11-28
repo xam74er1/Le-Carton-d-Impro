@@ -1,0 +1,83 @@
+name: Build Release APK
+
+# Fires when a version tag is pushed, e.g. `git tag v1.2.0 && git push origin v1.2.0`.
+# Builds a standalone release APK (JS bundled in, debug-signed, for personal use) —
+# not a dev-client build that needs a Metro server — and attaches it to a GitHub Release.
+on:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Check code (types, lint, tests)
+        run: npm run check
+
+      # Align the app version with the tag (v1.2.3 -> version 1.2.3, versionCode 10203).
+      # Only edits the CI checkout, nothing is committed.
+      - name: Set app version from tag
+        run: |
+          node -e '
+            const fs = require("fs");
+            const tag = process.env.GITHUB_REF_NAME.replace(/^v/, "");
+            const m = tag.match(/^(\d+)\.(\d+)\.(\d+)/);
+            if (!m) { console.error("Tag must look like v1.2.3, got " + process.env.GITHUB_REF_NAME); process.exit(1); }
+            const [major, minor, patch] = m.slice(1).map(Number);
+            const app = JSON.parse(fs.readFileSync("app.json", "utf8"));
+            app.expo.version = tag;
+            app.expo.android = { ...app.expo.android, versionCode: major * 10000 + minor * 100 + patch };
+            fs.writeFileSync("app.json", JSON.stringify(app, null, 2));
+            console.log("version", app.expo.version, "versionCode", app.expo.android.versionCode);
+          '
+
+      # The android/ folder is generated (git-ignored): never committed.
+      - name: Generate native Android project
+        run: npx expo prebuild --platform android --no-install
+
+      - name: Setup JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+
+      - name: Build release APK
+        working-directory: android
+        run: ./gradlew assembleRelease --no-daemon
+
+      - name: Rename APK with version
+        id: apk
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          mkdir -p out
+          cp android/app/build/outputs/apk/release/app-release.apk "out/carton-impro-${VERSION}.apk"
+          echo "path=out/carton-impro-${VERSION}.apk" >> "$GITHUB_OUTPUT"
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: apk
+          path: ${{ steps.apk.outputs.path }}
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: ${{ steps.apk.outputs.path }}
+          generate_release_notes: true

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Nouveau match</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+button,input{font-family:inherit}
+.ph{width:390px;height:844px;box-sizing:border-box;border-radius:40px;overflow:hidden;position:relative;display:flex;flex-direction:column;font-family:Inter,sans-serif;color:#1B1740;background:linear-gradient(180deg,#F1ECFF 0%,#FFFFFF 40%,#F6F2FF 100%)}
+.sb{height:44px;padding:16px 28px 0;display:flex;justify-content:space-between;align-items:center;font:600 14px Inter,sans-serif;box-sizing:border-box;flex:none}
+.card{background:#fff;border-radius:20px;box-shadow:0 8px 24px rgba(91,61,245,.10)}
+.btn{height:56px;border:none;border-radius:18px;background:linear-gradient(135deg,#7C5CFF,#5B3DF5);color:#fff;font:600 18px Inter,sans-serif;box-shadow:0 8px 20px rgba(91,61,245,.30)}
+.top{display:flex;align-items:center;padding:0 12px;height:52px;flex:none}
+.back{width:44px;height:44px;border:none;background:transparent;color:#1B1740;display:flex;align-items:center;justify-content:center}
+.ttl{flex:1;text-align:center;font:600 19px Inter,sans-serif;margin:0;padding-right:44px}
+.h{margin:0;font:700 17px Inter,sans-serif}
+.chip{height:40px;padding:0 16px;border:1px solid #E4DBFF;border-radius:999px;background:#fff;color:#1B1740;font:500 14px Inter,sans-serif}
+.chip.on{background:#5B3DF5;border-color:#5B3DF5;color:#fff;font-weight:600}
+.tg{appearance:none;-webkit-appearance:none;width:52px;height:30px;border-radius:15px;background:#D9D0FF;position:relative;margin:0}
+.tg:checked{background:#5B3DF5}
+.tg::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff}
+.tg:checked::after{left:25px}
+</style>
+</helmet>
+<div class="ph">
+<div class="sb"><span>9:41</span><svg width="64" height="14" viewBox="0 0 64 14" fill="#1B1740" aria-hidden="true"><path d="M0 4Q10-2 20 4L10 14z"></path><path d="M26 14V2L38 14z"></path><rect x="46" y="1" width="9" height="12" rx="2.5"></rect></svg></div>
+<div class="top"><button class="back" aria-label="Retour"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button><h1 class="ttl">Nouveau match</h1></div>
+<div style="flex: 1; min-height: 0; padding: 4px 20px 20px; display: flex; flex-direction: column; gap: 10px">
+<h2 class="h">Durée globale</h2>
+<div class="card" style="padding: 8px 10px 8px 16px; display: flex; align-items: center; gap: 12px; height: 56px; box-sizing: border-box">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1B1740" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="13" r="8"></circle><path d="M12 9v4l2.5 2M9 3h6"></path></svg>
+<span style="flex: 1; text-align: center; font-size: 22px; font-weight: 600">45 min</span>
+<button aria-label="Moins" style="width: 44px; height: 44px; border: none; border-radius: 50%; background: #F1ECFF; color: #1B1740; font-size: 22px">−</button>
+<button aria-label="Plus" style="width: 44px; height: 44px; border: none; border-radius: 50%; background: #F1ECFF; color: #1B1740; font-size: 22px">+</button>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: baseline"><h2 class="h">Catégories</h2><button style="border: none; background: transparent; min-height: 44px; font-size: 13px; color: #5A5780">Tout sélectionner</button></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: -8px">
+<button class="chip on">Libre</button><button class="chip">Western</button><button class="chip">Science-Fiction</button><button class="chip">Amour</button><button class="chip">Sport</button><button class="chip">Fantastique</button><button class="chip" aria-label="Ajouter une catégorie" style="width: 44px; padding: 0">+</button>
+</div>
+<span style="font-size: 13px; color: #5A5780">Libre par défaut · joueurs illimités. Ajoutez vos catégories avec +.</span>
+<h2 class="h" style="margin-top: 4px">Équipes</h2>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<div class="card" style="padding: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px"><span style="width: 20px; height: 20px; border-radius: 50%; background: #3B82F6"></span><b style="font-size: 15px">Les Bleus</b><span style="font-size: 13px; color: #5A5780">0 faute</span></div>
+<div class="card" style="padding: 12px; display: flex; flex-direction: column; align-items: center; gap: 4px"><span style="width: 20px; height: 20px; border-radius: 50%; background: #F97316"></span><b style="font-size: 15px">Les Violets</b><span style="font-size: 13px; color: #5A5780">0 faute</span></div>
+</div>
+<button style="align-self: center; height: 44px; padding: 0 18px; border: 1px solid #E4DBFF; border-radius: 14px; background: #fff; color: #1B1740; font-size: 14px; font-weight: 600">+ Ajouter une équipe</button>
+<div style="display: flex; align-items: center; justify-content: space-between; min-height: 48px"><label for="pts" class="h">Points optionnels</label><input id="pts" class="tg" type="checkbox" checked></div>
+<div style="flex: 1"></div>
+<button class="btn">Lancer le match</button>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

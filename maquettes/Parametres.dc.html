@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Paramètres</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+button,input{font-family:inherit}
+.ph{width:390px;height:844px;box-sizing:border-box;border-radius:40px;overflow:hidden;position:relative;display:flex;flex-direction:column;font-family:Inter,sans-serif;color:#1B1740;background:linear-gradient(180deg,#F1ECFF 0%,#FFFFFF 40%,#F6F2FF 100%)}
+.sb{height:44px;padding:16px 28px 0;display:flex;justify-content:space-between;align-items:center;font:600 14px Inter,sans-serif;box-sizing:border-box;flex:none}
+.h{margin:8px 0 0;font:700 18px Inter,sans-serif}
+.r{display:flex;align-items:center;justify-content:space-between;min-height:48px;border-bottom:1px solid #ECE6FF;font-size:16px}
+.tg{appearance:none;-webkit-appearance:none;width:52px;height:30px;border-radius:15px;background:#D9D0FF;position:relative;margin:0}
+.tg:checked{background:#5B3DF5}
+.tg::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff}
+.tg:checked::after{left:25px}
+.pm{width:40px;height:40px;border:none;border-radius:50%;background:#F1ECFF;color:#1B1740;font-size:20px}
+</style>
+</helmet>
+<div class="ph">
+<div class="sb"><span>9:41</span><svg width="64" height="14" viewBox="0 0 64 14" fill="#1B1740" aria-hidden="true"><path d="M0 4Q10-2 20 4L10 14z"></path><path d="M26 14V2L38 14z"></path><rect x="46" y="1" width="9" height="12" rx="2.5"></rect></svg></div>
+<div style="display: flex; align-items: center; padding: 0 12px; height: 52px; flex: none"><button aria-label="Retour" style="width: 44px; height: 44px; border: none; background: transparent; color: #1B1740; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button><h1 style="margin: 0; flex: 1; text-align: center; font: 600 19px Inter, sans-serif; padding-right: 44px">Paramètres</h1></div>
+<div style="flex: 1; min-height: 0; padding: 4px 22px 20px; display: flex; flex-direction: column">
+<h2 class="h">Notifications</h2>
+<div class="r"><label for="a0">Vibrations</label><input id="a0" class="tg" type="checkbox" checked></div>
+<div class="r"><label for="a1">Alerte 2 min</label><input id="a1" class="tg" type="checkbox" checked></div>
+<div class="r"><label for="a2">Alerte 1 min</label><input id="a2" class="tg" type="checkbox" checked></div>
+<div class="r"><label for="a3">Alerte 30 s</label><input id="a3" class="tg" type="checkbox" checked></div>
+<div class="r"><label for="a4">Alerte 10 s</label><input id="a4" class="tg" type="checkbox" checked></div>
+<div class="r"><label for="a5">Fin du temps (vibration longue)</label><input id="a5" class="tg" type="checkbox" checked></div>
+<h2 class="h" style="margin-top: 20px">Match</h2>
+<div class="r"><span>Durée du caucus</span><span style="display: flex; align-items: center; gap: 8px"><button class="pm" aria-label="Moins">−</button><b style="min-width: 40px; text-align: center">20 s</b><button class="pm" aria-label="Plus">+</button></span></div>
+<button class="r" style="border: none; border-bottom: 1px solid #ECE6FF; background: transparent; color: #1B1740; font-family: inherit; padding: 0; text-align: left"><span>Gérer mes catégories</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5A5780" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></button>
+<h2 class="h" style="margin-top: 20px">Apparence</h2>
+<button class="r" style="border: none; background: transparent; color: #1B1740; font-family: inherit; padding: 0; text-align: left"><span style="display: flex; align-items: center; gap: 12px"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="#FBBF24"></circle><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2" stroke="#FBBF24" stroke-width="2" stroke-linecap="round"></path></svg>Thème clair</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5A5780" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></button>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

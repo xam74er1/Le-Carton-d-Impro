@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Match en cours, caucus</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+button,input{font-family:inherit}
+.ph{width:390px;height:844px;box-sizing:border-box;border-radius:40px;overflow:hidden;position:relative;display:flex;flex-direction:column;font-family:Inter,sans-serif;color:#1B1740;background:linear-gradient(180deg,#F1ECFF 0%,#FFFFFF 40%,#F6F2FF 100%)}
+.sb{height:44px;padding:16px 28px 0;display:flex;justify-content:space-between;align-items:center;font:600 14px Inter,sans-serif;box-sizing:border-box;flex:none}
+.btn{height:56px;border:none;border-radius:18px;background:linear-gradient(135deg,#7C5CFF,#5B3DF5);color:#fff;font:600 18px Inter,sans-serif;display:flex;align-items:center;justify-content:center;gap:10px;box-shadow:0 8px 20px rgba(91,61,245,.30)}
+.st{display:flex;align-items:center;gap:14px;min-height:40px;font-size:16px}
+.dot{width:20px;height:20px;border-radius:50%;background:#D9D0FF;flex:none}
+.dot.on{background:#5B3DF5;box-shadow:0 0 0 4px #EDE9FE}
+</style>
+</helmet>
+<div class="ph">
+<div class="sb"><span>9:41</span><svg width="64" height="14" viewBox="0 0 64 14" fill="#1B1740" aria-hidden="true"><path d="M0 4Q10-2 20 4L10 14z"></path><path d="M26 14V2L38 14z"></path><rect x="46" y="1" width="9" height="12" rx="2.5"></rect></svg></div>
+<div style="display: flex; align-items: center; padding: 0 12px 0 24px; height: 52px; flex: none">
+<span style="width: 12px; height: 12px; border-radius: 50%; background: #E11D48; margin-right: 10px"></span>
+<h1 style="margin: 0; flex: 1; font: 600 18px Inter, sans-serif">Match en cours</h1>
+<span style="font-size: 14px; font-weight: 600; margin-right: 8px">38:12</span>
+<button aria-label="Réglages" style="width: 44px; height: 44px; border: none; background: transparent; color: #1B1740; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="3.4" fill="#fff"></circle><path d="M10 2h4l.6 2.6 2.2 1 2.3-1.4 2.8 2.8-1.4 2.3 1 2.2L22 10v4l-2.6.6-1 2.2 1.4 2.3-2.8 2.8-2.3-1.4-2.2 1L14 22h-4l-.6-2.6-2.2-1-2.3 1.4-2.8-2.8 1.4-2.3-1-2.2L2 14v-4l2.6-.6 1-2.2L4.2 4.9 7 2.1l2.3 1.4 2.2-1z" fill-rule="evenodd"></path><circle cx="12" cy="12" r="3.4" fill="#F1ECFF"></circle></svg></button>
+</div>
+<div style="flex: 1; min-height: 0; padding: 0 20px 24px; display: flex; flex-direction: column; gap: 16px">
+<div style="text-align: center; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; color: #5A5780">Catégorie 2 · Western · Comparé</span><span style="font: 700 22px 'Space Grotesk', sans-serif">Duel au saloon</span></div>
+<div style="display: flex; justify-content: center; padding: 6px 0">
+<div style="position: relative; width: 290px; height: 290px">
+<svg width="290" height="290" viewBox="0 0 290 290" aria-hidden="true"><defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7C5CFF"></stop><stop offset="1" stop-color="#4C32C8"></stop></linearGradient></defs><circle cx="145" cy="145" r="124" fill="#fff" stroke="#E4DBFF" stroke-width="14"></circle><circle cx="145" cy="145" r="124" fill="none" stroke="url(#rg)" stroke-width="14" stroke-linecap="round" stroke-dasharray="779" stroke-dashoffset="195" transform="rotate(-90 145 145)"></circle></svg>
+<div style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center"><span style="font-size: 24px; font-weight: 600">Caucus</span><span style="font: 700 80px 'Space Grotesk', sans-serif; line-height: 1.05; font-variant-numeric: tabular-nums">00:20</span></div>
+</div>
+</div>
+<button class="btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"></path></svg>Lancer le jeu</button>
+<div style="display: flex; flex-direction: column; gap: 2px; padding: 0 8px">
+<div class="st"><span class="dot on"></span><b style="flex: 1">Caucus</b><span style="color: #5A5780">20 s</span></div>
+<div class="st"><span class="dot"></span><span style="flex: 1">Jeu</span><span style="color: #5A5780">1:30</span></div>
+<div class="st"><span class="dot"></span><span style="flex: 1; color: #5A5780">Catégorie suivante</span><span style="color: #5A5780">—</span></div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

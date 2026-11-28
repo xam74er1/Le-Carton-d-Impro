@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Jeu en cours</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+button,input{font-family:inherit}
+.ph{width:390px;height:844px;box-sizing:border-box;border-radius:40px;overflow:hidden;position:relative;display:flex;flex-direction:column;font-family:Inter,sans-serif;color:#1B1740;background:linear-gradient(180deg,#F1ECFF 0%,#FFFFFF 40%,#F6F2FF 100%)}
+.sb{height:44px;padding:16px 28px 0;display:flex;justify-content:space-between;align-items:center;font:600 14px Inter,sans-serif;box-sizing:border-box;flex:none}
+.b2{height:56px;border:none;border-radius:18px;font:600 17px Inter,sans-serif;display:flex;align-items:center;justify-content:center;gap:8px}
+.fa{height:44px;padding:0 14px;border:1px solid #E4DBFF;border-radius:999px;background:#fff;color:#1B1740;font:500 13px Inter,sans-serif;display:flex;align-items:center;gap:8px}
+</style>
+</helmet>
+<div class="ph">
+<div class="sb"><span>9:41</span><svg width="64" height="14" viewBox="0 0 64 14" fill="#1B1740" aria-hidden="true"><path d="M0 4Q10-2 20 4L10 14z"></path><path d="M26 14V2L38 14z"></path><rect x="46" y="1" width="9" height="12" rx="2.5"></rect></svg></div>
+<div style="display: flex; align-items: center; padding: 0 12px 0 24px; height: 52px; flex: none"><span style="width: 12px; height: 12px; border-radius: 50%; background: #E11D48; margin-right: 10px"></span><h1 style="margin: 0; flex: 1; font: 600 18px Inter, sans-serif">Match en cours</h1><span style="font-size: 14px; font-weight: 600; margin-right: 8px">36:42</span></div>
+<div style="flex: 1; min-height: 0; padding: 0 20px 24px; display: flex; flex-direction: column; gap: 14px">
+<div style="text-align: center; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; color: #5A5780">Catégorie 2 · Western · Comparé</span><span style="font: 700 22px 'Space Grotesk', sans-serif">Duel au saloon</span></div>
+<div style="display: flex; justify-content: center; padding: 4px 0">
+<div style="position: relative; width: 290px; height: 290px">
+<svg width="290" height="290" viewBox="0 0 290 290" aria-hidden="true"><circle cx="145" cy="145" r="124" fill="#fff" stroke="#DCFCE7" stroke-width="14"></circle><circle cx="145" cy="145" r="124" fill="none" stroke="#16A34A" stroke-width="14" stroke-linecap="round" stroke-dasharray="779" stroke-dashoffset="623" transform="rotate(-90 145 145)"></circle></svg>
+<div style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center"><span style="font-size: 24px; font-weight: 600; color: #15803D">Jeu</span><span style="font: 700 88px 'Space Grotesk', sans-serif; line-height: 1.05; font-variant-numeric: tabular-nums; color: #15803D">1:12</span></div>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<button class="b2" style="background: #F59E0B; color: #1B1740"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"></path></svg>Pause</button>
+<button class="b2" style="background: linear-gradient(135deg, #7C5CFF, #5B3DF5); color: #fff"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 6h12v12H6z"></path></svg>Terminer</button>
+</div>
+<span style="text-align: center; font-size: 13px; color: #5A5780">Prochaine vibration à 1 min</span>
+<div style="display: flex; gap: 8px; justify-content: center; margin-top: auto">
+<button class="fa"><span style="width: 10px; height: 10px; border-radius: 50%; background: #3B82F6"></span>Bleus · 0 faute +</button>
+<button class="fa"><span style="width: 10px; height: 10px; border-radius: 50%; background: #F97316"></span>Violets · 0 faute +</button>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

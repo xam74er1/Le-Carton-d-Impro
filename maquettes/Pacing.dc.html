@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Pacing du match</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+button,input{font-family:inherit}
+.ph{width:390px;height:844px;box-sizing:border-box;border-radius:40px;overflow:hidden;position:relative;display:flex;flex-direction:column;font-family:Inter,sans-serif;color:#1B1740;background:linear-gradient(180deg,#F1ECFF 0%,#FFFFFF 40%,#F6F2FF 100%)}
+.sb{height:44px;padding:16px 28px 0;display:flex;justify-content:space-between;align-items:center;font:600 14px Inter,sans-serif;box-sizing:border-box;flex:none}
+.card{background:#fff;border-radius:20px;box-shadow:0 8px 24px rgba(91,61,245,.10)}
+.it{display:flex;align-items:center;gap:8px;padding:10px 10px 10px 8px}
+.it .t{flex: 1;display:flex;flex-direction:column;gap:2px}
+.it .t small{font:600 12px Inter,sans-serif;color:#4C32C8}
+.it .t b{font:600 16px Inter,sans-serif}
+.it .t i{font:400 12px Inter,sans-serif;color:#5A5780;font-style:normal}
+.gr{width:28px;color:#B2ADD0;display:flex;justify-content:center}
+.cb{height:44px;padding:0 14px;border:none;border-radius:14px;background:#F59E0B;color:#1B1740;font:700 14px Inter,sans-serif}
+</style>
+</helmet>
+<div class="ph">
+<div class="sb"><span>9:41</span><svg width="64" height="14" viewBox="0 0 64 14" fill="#1B1740" aria-hidden="true"><path d="M0 4Q10-2 20 4L10 14z"></path><path d="M26 14V2L38 14z"></path><rect x="46" y="1" width="9" height="12" rx="2.5"></rect></svg></div>
+<div style="display: flex; align-items: center; padding: 0 12px; height: 52px; flex: none"><button aria-label="Retour" style="width: 44px; height: 44px; border: none; background: transparent; color: #1B1740; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button><h1 style="margin: 0; flex: 1; text-align: center; font: 600 19px Inter, sans-serif; padding-right: 44px">Pacing du match</h1></div>
+<div style="flex: 1; min-height: 0; padding: 4px 18px 20px; display: flex; flex-direction: column; gap: 10px">
+<div style="border-radius: 22px; background: linear-gradient(135deg, #7C5CFF, #4C32C8); color: #fff; padding: 14px 18px; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 8px 20px rgba(91,61,245,0.30)">
+<div style="display: flex; flex-direction: column"><span style="font-size: 13px; color: #DDD6FF">Temps global</span><span style="font: 700 40px 'Space Grotesk', sans-serif; line-height: 1.1">45:00</span></div>
+<button aria-label="Lancer le temps global" style="width: 60px; height: 60px; border-radius: 50%; border: none; background: #fff; color: #4C32C8; display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></button>
+</div>
+<div style="display: flex; align-items: baseline; justify-content: space-between"><h2 style="margin: 0; font: 700 17px Inter, sans-serif">Ordre des catégories</h2><span style="font-size: 12px; color: #5A5780">Glisser pour réordonner</span></div>
+<div class="card it"><span class="gr" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="9" cy="6" r="1.8"></circle><circle cx="15" cy="6" r="1.8"></circle><circle cx="9" cy="12" r="1.8"></circle><circle cx="15" cy="12" r="1.8"></circle><circle cx="9" cy="18" r="1.8"></circle><circle cx="15" cy="18" r="1.8"></circle></svg></span><div class="t"><small>1 · Libre</small><b>Un robot au salon</b><i>Mixte · illimité · 1 min</i></div><button class="cb">Caucus</button></div>
+<div class="card it"><span class="gr" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="9" cy="6" r="1.8"></circle><circle cx="15" cy="6" r="1.8"></circle><circle cx="9" cy="12" r="1.8"></circle><circle cx="15" cy="12" r="1.8"></circle><circle cx="9" cy="18" r="1.8"></circle><circle cx="15" cy="18" r="1.8"></circle></svg></span><div class="t"><small>2 · Western</small><b>Duel au saloon</b><i>Comparé · 3 joueurs · 2 min</i></div><button class="cb">Caucus</button></div>
+<div class="card it"><span class="gr" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="9" cy="6" r="1.8"></circle><circle cx="15" cy="6" r="1.8"></circle><circle cx="9" cy="12" r="1.8"></circle><circle cx="15" cy="12" r="1.8"></circle><circle cx="9" cy="18" r="1.8"></circle><circle cx="15" cy="18" r="1.8"></circle></svg></span><div class="t"><small>3 · Amour</small><b>Une dispute au karaoké</b><i>Mixte · 2 joueurs · 3 min</i></div><button class="cb">Caucus</button></div>
+<div style="border: 2px dashed #B9A9FF; border-radius: 20px; display: flex; align-items: center; gap: 8px; padding: 10px 10px 10px 8px"><span class="gr" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="9" cy="6" r="1.8"></circle><circle cx="15" cy="6" r="1.8"></circle><circle cx="9" cy="12" r="1.8"></circle><circle cx="15" cy="12" r="1.8"></circle><circle cx="9" cy="18" r="1.8"></circle><circle cx="15" cy="18" r="1.8"></circle></svg></span><div class="t" style="flex: 1; display: flex; flex-direction: column; gap: 2px"><small style="font: 600 12px Inter, sans-serif; color: #4C32C8">4 · Libre</small><b style="font: 600 16px Inter, sans-serif; color: #4C32C8">Placer un thème</b></div><button aria-label="Placer un thème" style="width: 44px; height: 44px; border: none; border-radius: 14px; background: #EDE9FE; color: #4C32C8; font-size: 24px">+</button></div>
+<div style="flex: 1"></div>
+<button style="height: 52px; border: 1px solid #E4DBFF; border-radius: 16px; background: #fff; color: #1B1740; font-size: 16px; font-weight: 600">+ Ajouter une catégorie</button>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
