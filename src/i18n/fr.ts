@@ -110,9 +110,10 @@ export const t = {
       free: 'Libres',
       counts: (done: number, todo: number) => `${done} joué${done > 1 ? 's' : ''} · ${todo} à jouer`,
     },
-    resetGlobal: 'Remettre le temps global à zéro',
-    resetGlobalConfirm: (duration: string) => `Remettre le temps global à ${duration} ?`,
-    globalReset: 'Temps global remis à zéro',
+    resetGlobal: 'Remettre le match à zéro',
+    resetGlobalConfirm: (duration: string) =>
+      `Remettre le temps global à ${duration} et tous les cartons à jouer ? Les scores sont conservés.`,
+    globalReset: 'Match remis à zéro',
     next: 'Prochain',
     startsIn: (d: string) => `dans ${d}`,
     noFit: 'Hors temps',
@@ -272,6 +273,20 @@ export const t = {
     { id: 'match-penalty', name: 'Punition de match', description: "Quand l'avertissement de la mauvaise conduite n'a pas été suffisant.", major: true },
   ],
 
+  credits: {
+    title: 'Crédits',
+    signs: "Signes d'arbitrage",
+    signsBody: "Pictogrammes et descriptions © Association Maldoror pour la LILANN",
+    openSheet: 'fiche originale (PDF)',
+    lilann: 'LILANN',
+    lilannHint: 'lilann.free.fr',
+    categories: 'Descriptions des catégories',
+    categoriesBody: "Textes usuels des règles d'improvisation",
+    fonts: 'Polices',
+    fontsBody: 'Inter et Space Grotesk',
+    openError: "Impossible d'ouvrir le lien",
+  },
+
   rules: {
     title: 'Règles & gestes',
     tabRules: 'Règles',
@@ -279,7 +294,6 @@ export const t = {
     tabSigns: 'Signes',
     signsHeading: "Signes d'arbitrage",
     signsHint: 'Les 16 signes officiels à faire au public et aux joueurs.',
-    signsCredit: "Signes d'arbitrage © Association Maldoror pour la LILANN (lilann.free.fr).",
     signMajor: 'Majeure',
     memo: 'Aide-mémoire des signes',
     rulesHeading: "Les règles d'impro",

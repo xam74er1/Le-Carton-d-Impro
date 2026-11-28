@@ -4,6 +4,7 @@ import { ChevronRight, Download, RotateCcw, Trash2, Upload } from 'lucide-react-
 import { StyleSheet, View } from 'react-native';
 
 import type { AlertThreshold, VibrationSettings } from '@/domain/types';
+import { CreditsCard } from '@/features/settings/Credits';
 import { exportData, importData, resetAllData } from '@/features/settings/dataActions';
 import { t } from '@/i18n/fr';
 import { formatDuration, formatMinutes } from '@/i18n/format';
@@ -174,6 +175,9 @@ export function SettingsScreen() {
           <Toggle value={settings.showAlertToasts} onChange={(showAlertToasts) => update({ showAlertToasts })} label={t.settings.showAlertToasts} />
         </Row>
       </Card>
+
+      <SectionHeader title={t.credits.title} />
+      <CreditsCard />
 
       <Txt variant="caption" tone="muted" align="center" style={styles.version}>
         {`${t.appName} · ${t.settings.version(Constants.expoConfig?.version ?? '1.0.0')}`}

@@ -1,7 +1,7 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 
-import { createCard, moveItem } from '@/domain/cards';
+import { createCard, moveItem, resetCardsProgress } from '@/domain/cards';
 import { createId } from '@/domain/id';
 import {
   awardPenalty,
@@ -35,6 +35,8 @@ interface MatchState {
 
   toggleGlobal: (id: string) => void;
   setGlobalTimer: (id: string, timer: TimerState) => void;
+  /** Back to the start of the match: global timer reset, running phase stopped, every card to play again. Scores are kept. */
+  resetProgress: (id: string) => void;
   adjustGlobal: (id: string, deltaMs: number) => void;
 
   addCard: (id: string, draft: CardDraft, sourceThemeId?: string | null) => string;
@@ -164,6 +166,15 @@ export const useMatchStore = create<MatchState>()(
         }),
 
       toggleGlobal: (id) => set((s) => patchMatch(s, id, (m) => ({ globalTimer: toggleTimer(m.globalTimer, Date.now()) }))),
+      resetProgress: (id) =>
+        set((s) =>
+          patchMatch(s, id, (m) => ({
+            globalTimer: createTimer(m.globalTimer.durationSec),
+            cards: resetCardsProgress(m.cards),
+            phase: null,
+            currentCardId: null,
+          })),
+        ),
       setGlobalTimer: (id, timer) => set((s) => patchMatch(s, id, () => ({ globalTimer: timer }))),
       adjustGlobal: (id, deltaMs) =>
         set((s) =>

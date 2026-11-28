@@ -11,6 +11,11 @@ export function moveItem<T>(list: T[], from: number, to: number): T[] {
   return next;
 }
 
+/** Puts every card back to "to play": status and played duration are cleared, theme and settings are kept. */
+export function resetCardsProgress(cards: Card[]): Card[] {
+  return cards.map(({ playedDurationSec: _played, ...card }) => ({ ...card, status: 'todo' as const }));
+}
+
 export function createCard(draft: CardDraft, sourceThemeId: string | null = null): Card {
   return { ...draft, theme: draft.theme.trim(), id: createId(), status: 'todo', sourceThemeId };
 }

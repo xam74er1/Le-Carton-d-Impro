@@ -5,7 +5,7 @@ import { Pressable, StyleSheet, View } from 'react-native';
 
 import { categoryName, findCategory } from '@/domain/cards';
 import { matchStats, nextSlotIndex, planMatch } from '@/domain/planning';
-import { createTimer, remainingMs } from '@/domain/timer';
+import { remainingMs } from '@/domain/timer';
 import type { Card } from '@/domain/types';
 import { CardEditorSheet } from '@/features/match/CardEditorSheet';
 import { CardRow } from '@/features/match/CardRow';
@@ -104,7 +104,10 @@ export default function MatchScreen() {
   const plan = planMatch(match, now, caucusSec);
   const stats = matchStats(match.cards);
 
-  const globalPristine = match.globalTimer.status === 'idle' && match.globalTimer.remainingMs === match.globalTimer.durationSec * 1000;
+  const globalPristine =
+    match.globalTimer.status === 'idle' &&
+    match.globalTimer.remainingMs === match.globalTimer.durationSec * 1000 &&
+    match.cards.every((c) => c.status === 'todo');
   const resetGlobal = async () => {
     const ok = await confirm(t.pacing.resetGlobalConfirm(formatDuration(match.globalTimer.durationSec)), {
       confirmLabel: t.pacing.resetGlobal,
@@ -112,7 +115,7 @@ export default function MatchScreen() {
       destructive: true,
     });
     if (!ok) return;
-    store.setGlobalTimer(match.id, createTimer(match.globalTimer.durationSec));
+    store.resetProgress(match.id);
     toast(t.pacing.globalReset);
   };
 

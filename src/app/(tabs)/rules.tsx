@@ -5,6 +5,7 @@ import Animated, { FadeIn } from 'react-native-reanimated';
 import type { Rule } from '@/domain/types';
 import { RuleEditSheet } from '@/features/rules/RuleEditSheet';
 import { SignCard, signGridStyle } from '@/features/rules/SignCard';
+import { SignsCredit } from '@/features/settings/Credits';
 import { refereeSigns } from '@/features/rules/signs';
 import { t } from '@/i18n/fr';
 import { useRulesStore } from '@/stores/rulesStore';
@@ -78,9 +79,7 @@ export default function RulesScreen() {
               <SignCard key={sign.id} sign={sign} />
             ))}
           </View>
-          <Txt variant="caption" tone="muted" align="center">
-            {t.rules.signsCredit}
-          </Txt>
+          <SignsCredit />
         </Animated.View>
       )}
       <View style={{ height: spacing.xl }} />

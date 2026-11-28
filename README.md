@@ -11,9 +11,9 @@ Application Android pour préparer un match d'improvisation, annoncer les carton
 </div>
 
 <p align="center">
-  <img src="docs/screenshots/01-accueil.png" alt="Accueil" width="230" />
-  <img src="docs/screenshots/02-match.png" alt="Planning du match" width="230" />
-  <img src="docs/screenshots/05-impro.png" alt="Chrono d'une impro" width="230" />
+  <img src="docs/screenshots/01-accueil.png" alt="Accueil" width="240" />
+  <img src="docs/screenshots/02-match.png" alt="Planning du match" width="240" />
+  <img src="docs/screenshots/05-impro.png" alt="Chrono d'une impro" width="240" />
 </p>
 
 ---
@@ -24,7 +24,7 @@ Application Android pour préparer un match d'improvisation, annoncer les carton
 - **Caucus et jeu** : un chrono géant avec anneau, caucus puis jeu enchaînés, pause, ajustement du temps, dépassement signalé.
 - **Vibrations, sans son** : le téléphone vibre à 2 min, 1 min, 30 s, 10 s et à la fin du temps, pour prévenir sans déranger le public.
 - **Planning en temps réel** : zone de statistiques (temps prévu, temps restant, cartons mixtes, comparés et libres), cartons colorés selon leur type, et pastille « Hors temps » sur ceux qui ne tiendraient plus.
-- **Temps global** : lancement, pause, correction à la main et remise à zéro.
+- **Temps global** : lancement, pause, correction à la main et remise à zéro du match (cartons à rejouer, scores conservés).
 - **Un carton dans le désordre, sans stress** : tu peux jouer n'importe quel carton, le déplacer, le raccourcir ou l'allonger d'un geste, le planning se recalcule tout seul.
 - **Aide-mémoire des signes d'arbitrage** : les 16 signes officiels avec leur description, accessibles d'un bouton depuis le match.
 - **Banque de thèmes** : plus de 140 catégories d'impro avec leur description, recherche, favoris, familles, tri alphabétique, récent ou plus joué, ajout rapide par collage d'une liste.
@@ -43,7 +43,7 @@ Dans l'onglet **Thèmes**, l'onglet **Tous** liste tous tes thèmes (tri A → Z
 Quand tu choisis une catégorie, une barre de recherche te permet de la retrouver parmi toutes ; seules les plus utilisées sont affichées par défaut. Le bouton **Nouvelle** crée une catégorie à la volée.
 
 <p align="center">
-  <img src="docs/screenshots/06-themes.png" alt="Banque de thèmes" width="260" />
+  <img src="docs/screenshots/06-themes.png" alt="Banque de thèmes" width="240" />
 </p>
 
 ### 2. Crée un match
@@ -63,20 +63,20 @@ Dans le match, **+ Ajouter un carton** : pioche un thème dans ta banque (ou **A
 5. Ajoute les **fautes** de chaque équipe d'un appui sur **+** (appui long pour retirer) ; les points suivent.
 
 <p align="center">
-  <img src="docs/screenshots/03-carton.png" alt="Carton plein écran" width="230" />
-  <img src="docs/screenshots/04-caucus.png" alt="Caucus" width="230" />
-  <img src="docs/screenshots/05-impro.png" alt="Impro en cours" width="230" />
+  <img src="docs/screenshots/03-carton.png" alt="Carton plein écran" width="240" />
+  <img src="docs/screenshots/04-caucus.png" alt="Caucus" width="240" />
+  <img src="docs/screenshots/05-impro.png" alt="Impro en cours" width="240" />
 </p>
 
 ### 5. Adapte-toi au temps réel
 
-En haut du match, le **temps global** se lance, se met en pause, se corrige au doigt (touche le chrono) et se **remet à zéro** avec le bouton rond fléché. Dessous, la zone de **statistiques** affiche le temps **prévu** pour les cartons restants (caucus compris), le temps **restant**, et le nombre de cartons **mixtes** (violet), **comparés** (ambre) et **libres** (catégorie Libre). Chaque carton prend une légère couleur de son type pour les repérer d'un coup d'œil.
+En haut du match, le **temps global** se lance, se met en pause, se corrige au doigt (touche le chrono) et se **remet à zéro** avec le bouton rond fléché (les cartons joués repassent aussi à jouer, les scores sont conservés). Dessous, la zone de **statistiques** affiche le temps **prévu** pour les cartons restants (caucus compris), le temps **restant**, et le nombre de cartons **mixtes** (violet), **comparés** (ambre) et **libres** (catégorie Libre). Chaque carton prend une légère couleur de son type pour les repérer d'un coup d'œil.
 
 Chaque carton à jouer porte une pastille (« Prochain », « dans 2 min 20 » ou « Hors temps » s'il ne tiendrait plus dans le temps global). Touche-la pour **jouer maintenant**, **passer en premier ou en dernier**, ou **retirer / ajouter 1 min** à sa durée. Tu peux aussi lancer le caucus de n'importe quel carton, l'ordre n'est jamais une contrainte.
 
 <p align="center">
-  <img src="docs/screenshots/02-match.png" alt="Planning du match" width="260" />
-  <img src="docs/screenshots/09-plan.png" alt="Changer le plan d'un carton" width="260" />
+  <img src="docs/screenshots/02-match.png" alt="Planning du match" width="240" />
+  <img src="docs/screenshots/09-plan.png" alt="Changer le plan d'un carton" width="240" />
 </p>
 
 ### 6. Les signes d'arbitrage sous la main
@@ -84,8 +84,8 @@ Chaque carton à jouer porte une pastille (« Prochain », « dans 2 min 20 » o
 Le bouton en forme de livre (barre du haut, dans le match et pendant le chrono) ouvre l'**aide-mémoire des signes** sans quitter l'écran. L'onglet **Règles** > **Signes** les affiche aussi en grand.
 
 <p align="center">
-  <img src="docs/screenshots/08-memo.png" alt="Aide-mémoire des signes" width="260" />
-  <img src="docs/screenshots/07-signes.png" alt="Signes d'arbitrage" width="260" />
+  <img src="docs/screenshots/08-memo.png" alt="Aide-mémoire des signes" width="240" />
+  <img src="docs/screenshots/07-signes.png" alt="Signes d'arbitrage" width="240" />
 </p>
 
 ### 7. Réglages et sauvegarde
@@ -93,7 +93,7 @@ Le bouton en forme de livre (barre du haut, dans le match et pendant le chrono) 
 Dans **Réglages** : alertes de vibration, durée du caucus, durée par défaut d'un thème, points et fautes, apparence, export et import des données. Une zone dangereuse permet de supprimer tous les thèmes, toutes les catégories, ou de tout réinitialiser (mode usine).
 
 <p align="center">
-  <img src="docs/screenshots/10-reglages.png" alt="Réglages" width="260" />
+  <img src="docs/screenshots/10-reglages.png" alt="Réglages" width="240" />
 </p>
 
 ---
@@ -108,7 +108,7 @@ L'APK est signé avec la clé de debug : il est fait pour un usage personnel, pa
 
 ## Crédits
 
-- Pictogrammes des signes d'arbitrage : © Association Maldoror pour la LILANN ([lilann.free.fr](http://lilann.free.fr)), découpés depuis la fiche « Match d'impro, signes d'arbitrage ».
+- Pictogrammes et descriptions des signes d'arbitrage : © Association Maldoror pour la LILANN ([lilann.free.fr](http://lilann.free.fr)), découpés depuis la fiche [« Match d'impro, signes d'arbitrage »](https://restonscalmes.com/wp-content/uploads/2013/09/signesdarbitrageimpro.pdf) (PDF). Ces crédits sont aussi affichés dans l'application : onglet **Règles** > **Signes** et section **Crédits** des Réglages.
 - Descriptions des catégories : textes usuels des règles d'improvisation.
 - Polices : Inter et Space Grotesk.
 
@@ -234,5 +234,5 @@ Tout est stocké sur le téléphone (MMKV), rien n'est envoyé en ligne. L'expor
 
 ## Icône et captures
 
-- L'icône (`assets/images/icon.png` et variantes adaptatives Android) est un carton jaune et un carton rouge d'arbitre sur fond violet.
-- Les captures de `docs/screenshots/` sont prises depuis l'aperçu web en format téléphone (390 × 844).
+- L'icône (`assets/images/icon.png` et variantes adaptatives Android) reprend le logo de l'application : deux masques de théâtre, un violet et un jaune, sur fond lavande.
+- Les captures de `docs/screenshots/` sont prises depuis l'aperçu web en format téléphone (390 × 844) et ont toutes la même taille.
